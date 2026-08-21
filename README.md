@@ -1,71 +1,64 @@
-#🌐MyWebsite
+<h1 align="center">🦇 Hello👋 Night Bug Hunters! I'm Joy Kumbhakar</h1>
 
-Welcome to my website! 🎉
+<h3 align="center">🐛 <i>"A professional Bug killer and Bug inventor. I like bugs bcuz they give me more strength for killing Bigger ones."</i> 🐛</h3>
 
-🚀 Live Demo
+<p align="center">
+  <a href="https://github.com/Joykumbhakar">
+    <img src="https://komarev.com/ghpvc/?username=Joykumbhakar&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  </a>
+</p>
 
-Visit the Website
+---
 
-🛠️ Tech Stack
+### 🕵️‍♂️ About Me
+- 🔭 I’m currently hunting down bugs and writing clean code!
+- 🏢 Proud member of **[@ProgramPros-cpu](https://github.com/ProgramPros-cpu)**
+- 🌐 Check out my digital space: **[joykumbhakar.vercel.app](https://joykumbhakar.vercel.app)**
+- 💡 Fun fact: *I invent bugs just to practice killing them.*
 
-HTML5
+---
 
-CSS3
+### 🛠️ Languages & Tools
+*(I added some common web-dev and hacker tools, feel free to change the icons to match your exact stack!)*
 
-JavaScript (Vanilla)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <!-- You can add/remove tools from the list below in the 'i=' parameter -->
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,linux,bash&theme=dark" />
+  </a>
+</p>
 
-📂 Project Structure
+---
 
-.
-├── index.html
-├── style.css
-├── script.js
-|── images
-└── README.md
+### 📊 My GitHub Stats
 
-⚙️ Features
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Joykumbhakar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Joy's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Joykumbhakar&theme=tokyonight&hide_border=true&background=0D1117" alt="Joy's Streak" width="48%" />
+</div>
 
-🎨 Modern Navigation Menu
+<br/>
 
-🌑 Dark Mode Toggle
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joykumbhakar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="60%" />
+</div>
 
-🧮 Built-in Calculator
+---
 
-🎶 Music & Video Sections
+### 🔗 Connect With Me
 
-🖼️ Screenshots
+<p align="left">
+  <a href="https://linkedin.com/in/joy-kumbhakar-889b66324" target="_blank">
+    <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://joykumbhakar.vercel.app" target="_blank">
+    <img align="center" src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=Vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
+<br>
 
-
-🚀 Getting Started
-
-Clone the repo:
-
-git clone https://programpros-cpu.github.io/joykumbhakar
-Navigate to the directory:
-
-cd your-repo
-
-Open index.html in your browser
-
-🛠️ Customization
-
-Update index.html to change content.
-
-Modify style.css to customize the theme.
-
-Edit script.js for functionality.
-
-🌐 Deployment
-
-This website is hosted using Your Hosting Platform.
-
-🔗 Connect with Me
-
-YouTube
-
-Instagram
-
-Contact Me
-
-Made with ❤️ by Joy
+<!-- Daily Developer Quote Widget -->
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote of the day" />
+</div>
