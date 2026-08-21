@@ -1,64 +1,69 @@
-# <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&pause=1000&color=111827&vCenter=true&width=500&lines=Hi%2C+I'm+Joy+Kumbhakar." alt="Hi, I'm Joy Kumbhakar" />
+<div align="center">
 
-### Full-Stack Developer · Android Developer · Electrical Engineering Student
+# JOY KUMBHAKAR
 
-<p>
-  <a href="https://github.com/Joykumbhakar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/joy-kumbhakar-889b66324/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://joykumbhakar.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" />
-  </a>
-</p>
+### Full-Stack & Android Developer
 
-> I build software, experiment with hardware, and turn ideas into working products.
+**Building software that connects the digital world with the physical one.**
 
-I'm **Joy Kumbhakar**, a developer and engineering student interested in the intersection of **software development, mobile applications, electronics, IoT, and artificial intelligence**.
+<br>
 
-I enjoy taking an idea through the entire journey:
+<a href="https://joykumbhakar.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+<a href="https://github.com/Joykumbhakar">
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://www.linkedin.com/in/joy-kumbhakar-889b66324/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 
-**Idea → Architecture → Development → Integration → Deployment**
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Joykumbhakar&style=flat-square&color=111111&label=PROFILE+VIEWS" alt="Profile Views">
+
+</div>
 
 ---
 
-## About Me
+## About
+
+I'm **Joy Kumbhakar**, a developer and engineering student focused on building practical software across **web, mobile, artificial intelligence, and IoT**.
+
+I enjoy taking ideas from an initial concept all the way to a working product:
+
+**Idea → Architecture → Development → Integration → Deployment**
+
+My work sits at the intersection of:
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="25%">
 
-### Full-Stack Development
+### Web
 
-Building modern web applications, APIs, interfaces, and complete digital products.
-
-</td>
-
-<td width="50%" valign="top">
-
-### Android Development
-
-Creating native Android applications with **Java and Kotlin**, with an emphasis on practical applications and clean UX.
+Modern interfaces, full-stack applications, APIs and digital products.
 
 </td>
-</tr>
+<td align="center" width="25%">
 
-<tr>
-<td width="50%" valign="top">
+### Android
 
-### Electronics & IoT
-
-Experimenting with **Arduino, sensors, microcontrollers, automation, and connected devices**.
+Native Android applications built with Java and Kotlin.
 
 </td>
+<td align="center" width="25%">
 
-<td width="50%" valign="top">
+### AI
 
-### AI & Automation
+LLM-powered assistants, automation and intelligent systems.
 
-Building intelligent systems that combine **LLMs, automation, APIs, and the physical world**.
+</td>
+<td align="center" width="25%">
+
+### IoT
+
+Arduino, electronics, connected devices and automation.
 
 </td>
 </tr>
@@ -66,88 +71,102 @@ Building intelligent systems that combine **LLMs, automation, APIs, and the phys
 
 ---
 
-# Technology Stack
+# Engineering Experience
 
-### Languages
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,kotlin,c,cpp" />
-</p>
+|                       | Experience                                                 |
+| :-------------------: | :--------------------------------------------------------- |
+|  **Web Development**  | **6+ Years** exploring, building and shipping web projects |
+|   **Native Android**  | **3+ Years** building Android applications                 |
+| **IoT & Electronics** | Hardware experiments, automation and connected systems     |
+|         **AI**        | LLM-powered applications and personal-assistant systems    |
 
-### Web Development
+</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind" />
-</p>
-
-### Android & Mobile
-
-<p>
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java" />
-</p>
-
-### AI, IoT & Electronics
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,arduino" />
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,firebase,mysql" />
-</p>
+> My focus isn't simply learning technologies — it's learning how to **combine them to build useful systems.**
 
 ---
 
-# Featured Projects
+# Featured Project
+
+<div align="center">
 
 ## Jasica AI
 
 ### LLM-powered Personal AI Assistant
 
-**Jasica AI** is an experimental personal assistant designed to go beyond conversation.
+</div>
 
-She can understand natural-language commands and interact with connected smart devices, creating a bridge between **AI and the physical world**.
+**Jasica AI** is one of my experiments in building an intelligent personal assistant that goes beyond conversation.
+
+The goal is to create an AI system capable of understanding natural-language requests, reasoning about them, and interacting with connected devices.
+
+### The Concept
 
 ```text
-User
-  │
-  ▼
-Natural Language
-  │
-  ▼
-┌──────────────────────┐
-│      Jasica AI       │
-│                      │
-│  LLM + Context       │
-│  Reasoning           │
-│  Tool / Action Layer │
-└──────────┬───────────┘
-           │
-           ▼
-     Smart Devices
-           │
-     ┌─────┼─────┐
-     ▼     ▼     ▼
-   Lights  AC   IoT
+                         USER
+                          │
+                          │ Natural Language
+                          ▼
+                 ┌─────────────────┐
+                 │    JASICA AI    │
+                 │                 │
+                 │      LLM        │
+                 │                 │
+                 │  Understand     │
+                 │  Context        │
+                 │  Reason         │
+                 │  Decide         │
+                 └────────┬────────┘
+                          │
+                          │ Tool / Action
+                          ▼
+                 ┌─────────────────┐
+                 │  ACTION LAYER   │
+                 └────────┬────────┘
+                          │
+              ┌───────────┼───────────┐
+              ▼           ▼           ▼
+           LIGHTS        AC        DEVICES
+              │           │           │
+              └───────────┼───────────┘
+                          ▼
+                    SMART HOME
 ```
 
-**Core areas**
+### What I'm Exploring With Jasica
 
-`LLM` · `AI Assistant` · `Automation` · `IoT` · `Smart Home` · `APIs`
+* Natural-language interaction
+* Large Language Models
+* AI assistants
+* Tool / function calling
+* Context-aware actions
+* Smart-device control
+* IoT integration
+* Home automation
+* API-driven automation
+* AI × physical-world interaction
+
+### The Vision
+
+Most assistants are designed primarily to **answer**.
+
+Jasica is an experiment in building an assistant that can **understand, reason and act**.
 
 > **Ask → Understand → Reason → Act**
 
 ---
 
+# Selected Work
+
 ## SecureThing
 
-### Secure Android File Management
+**Private Android File Management**
 
-A security-focused Android application designed for private file management and protected digital content.
+A security-focused Android application for managing private digital files and protected content.
 
-**Focus**
+**Technology**
 
 `Android` · `Java` · `Kotlin` · `File Management` · `Encryption`
 
@@ -155,61 +174,89 @@ A security-focused Android application designed for private file management and 
 
 ## SecureThing Store
 
-### Electronics Marketplace
+**Electronics Marketplace**
 
 An e-commerce project focused on buying and selling second-hand electronics and components.
 
-**Focus**
+**Technology**
 
-`Web Development` · `UI/UX` · `E-Commerce` · `Product Management`
+`HTML` · `CSS` · `JavaScript` · `E-Commerce` · `UI/UX`
 
 ---
 
 ## IoT & Home Automation
 
-### Software meets Hardware
+**Software meets Hardware**
 
-Experimental projects combining software with electronics to build practical automation systems.
+A collection of experiments combining software, electronics, sensors and microcontrollers to build practical automation systems.
 
-**Focus**
+**Technology**
 
 `Arduino` · `C/C++` · `Sensors` · `Embedded Systems` · `Automation`
 
 ---
 
-# What I'm Exploring
+## Personal Portfolio
+
+**My digital workspace**
+
+A personal portfolio showcasing my projects, development experience, technical interests and experiments.
+
+**→** [joykumbhakar.vercel.app](https://joykumbhakar.vercel.app)
+
+---
+
+# Technology
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,kotlin,c,cpp" alt="Languages">
+</p>
+
+### Web
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind" alt="Web Technologies">
+</p>
+
+### Android
+
+<p>
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java" alt="Android Technologies">
+</p>
+
+### AI · IoT · Hardware
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,arduino" alt="AI and IoT Technologies">
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,firebase,mysql" alt="Development Tools">
+</p>
+
+---
+
+# Currently Exploring
 
 <table>
 <tr>
-<td>
+<td width="50%">
 
-**Web Engineering**
+### Artificial Intelligence
 
-Modern frontend architecture, backend systems, APIs, and scalable applications.
-
-</td>
-<td>
-
-**Artificial Intelligence**
-
-LLMs, AI assistants, automation, tool calling, and intelligent applications.
+Exploring **LLMs, AI assistants, automation, tool calling and intelligent applications**.
 
 </td>
-</tr>
 
-<tr>
-<td>
+<td width="50%">
 
-**Android**
+### System Design
 
-Native application development, system integration, and mobile UX.
-
-</td>
-<td>
-
-**IoT & Embedded Systems**
-
-Microcontrollers, sensors, automation, and communication between software and hardware.
+Learning how applications, APIs and distributed components work together as complete systems.
 
 </td>
 </tr>
@@ -217,16 +264,17 @@ Microcontrollers, sensors, automation, and communication between software and ha
 <tr>
 <td>
 
-**System Design**
+### IoT & Embedded Systems
 
-Learning how larger software systems are architected, connected, deployed, and maintained.
+Experimenting with **microcontrollers, sensors, automation and connected devices**.
 
 </td>
+
 <td>
 
-**Product Engineering**
+### Product Engineering
 
-Turning ideas into complete products rather than isolated pieces of code.
+Turning ideas into complete products instead of isolated code experiments.
 
 </td>
 </tr>
@@ -234,11 +282,17 @@ Turning ideas into complete products rather than isolated pieces of code.
 
 ---
 
-# The Bug Hunter Philosophy
+# Engineering Philosophy
 
-I started with a simple idea:
+I started with a simple principle:
 
-> **Don't just fix the bug. Understand the system that created it.**
+<div align="center">
+
+## Don't just fix the bug.
+
+## Understand the system that created it.
+
+</div>
 
 ```text
         FIND
@@ -250,7 +304,7 @@ I started with a simple idea:
         DEBUG
           │
           ▼
-        FIX
+         FIX
           │
           ▼
        IMPROVE
@@ -267,76 +321,82 @@ I want to understand **why it works, why it breaks, and how to build it better.*
 
 ---
 
+# What I'm Building Toward
+
+<div align="center">
+
+### SOFTWARE × MOBILE × AI × ELECTRONICS
+
+</div>
+
+My long-term direction is to become a stronger **full-stack and systems-oriented engineer** capable of working across the complete product lifecycle.
+
+From:
+
+**Interface → Backend → Mobile → AI → Hardware → Automation**
+
+I want to build systems where these technologies don't exist independently, but work together to solve real problems.
+
+---
+
 # GitHub Activity
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Joykumbhakar&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joykumbhakar&layout=compact&hide_border=true"
-    height="165"
-  />
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Joykumbhakar&hide_border=true"
-  />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Joykumbhakar&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="170" alt="GitHub Statistics">
 
----
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joykumbhakar&layout=compact&hide_border=true&langs_count=8" height="170" alt="Top Languages">
 
-# Engineering Direction
+</div>
 
-I'm interested in building products at the intersection of:
+<br>
 
-<p align="center">
+<div align="center">
 
-### Software × Mobile × Electronics × AI
+<img src="https://streak-stats.demolab.com?user=Joykumbhakar&hide_border=true" alt="GitHub Streak">
 
-</p>
-
-My goal is to become a stronger **full-stack and systems-oriented engineer** capable of working across the complete product lifecycle — from interface design and backend architecture to mobile applications, artificial intelligence, and connected hardware.
+</div>
 
 ---
 
-# Let's Connect
+# Connect
 
-I'm interested in:
+I'm always interested in:
 
-* Open-source collaboration
-* Full-stack development
-* Android development
-* Artificial Intelligence
-* LLM applications
-* IoT & embedded systems
-* Smart-home automation
-* Product engineering
-* Interesting engineering experiments
+`Open Source` · `AI` · `Android` · `Full-Stack Development` · `IoT` · `Automation` · `Product Engineering`
 
-<p>
-  <a href="https://joykumbhakar.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/joy-kumbhakar-889b66324/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/thejoykumbhakar">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://x.com/ProgramPros">
-    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" />
-  </a>
-</p>
+<br>
+
+<div align="center">
+
+<a href="https://joykumbhakar.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+
+<a href="https://www.linkedin.com/in/joy-kumbhakar-889b66324/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="https://instagram.com/thejoykumbhakar">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
+
+<a href="https://x.com/ProgramPros">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+</a>
+
+</div>
 
 ---
 
-<p align="center">
+<div align="center">
 
-**Hunt bugs. Build things. Keep learning.**
+### Hunt bugs. Build things. Keep learning.
 
-<sub>Thanks for visiting my GitHub.</sub>
+<sub>Thanks for visiting my GitHub profile.</sub>
 
-</p>
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:111111,100:2F6BFF" width="100%" alt="Footer">
+
+</div>
