@@ -1,131 +1,327 @@
 <div align="center">
 
-<img width="100%" alt="Joy Kumbhakar header" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1D4ED8,100:38BDF8&text=Joy%20Kumbhakar&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Native%20Android%20Developer&descSize=18&descAlignY=58&animation=fadeIn" />
+<!-- ═════════════════════════ HERO ═════════════════════════ -->
 
 <a href="https://joykumbhakar.vercel.app">
-  <img alt="Animated intro" src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=640&height=40&lines=Hi%2C+I'm+Joy+%F0%9F%91%8B;Full-Stack+%26+Android+Developer;Building+Web%2C+Mobile+%26+AI%2FIoT+Apps;4%2B+Years+%C2%B7+3%C3%97+Hackathon+Winner" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&section=header&height=210&color=1C1C1E&text=Joy%20Kumbhakar&fontColor=F5F5F7&fontSize=56&fontAlignY=40&desc=Full-Stack%20Developer%20%C2%B7%20Android%20Developer&descSize=20&descAlignY=64&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=rect&section=header&height=210&color=F5F5F7&text=Joy%20Kumbhakar&fontColor=1D1D1F&fontSize=56&fontAlignY=40&desc=Full-Stack%20Developer%20%C2%B7%20Android%20Developer&descSize=20&descAlignY=64&animation=fadeIn" width="100%" alt="Joy Kumbhakar, Full-Stack Developer and Android Developer">
+</picture>
 </a>
 
-Architecting resilient web platforms, native Android apps, and hardware-integrated software.
-Based in Asansol, India — collaborating with clients and teams worldwide.
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=0071E3&center=true&vCenter=true&width=850&height=60&lines=I+build+software+that+connects+the+digital+world+with+the+physical+world.;Full-Stack+%7C+Android+%7C+AI+%7C+IoT;Building+Jasica+AI%2C+an+LLM-powered+personal+assistant.;Turning+ideas+into+working+products." alt="Animated introduction">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-joykumbhakar.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://joykumbhakar.vercel.app)
-[![Email](https://img.shields.io/badge/Email-thejoykumbhakar@gmail.com-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thejoykumbhakar@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joy_Kumbhakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joy-kumbhakar-889b66324)
+<p>
+  <a href="https://joykumbhakar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0071E3?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
+  <a href="https://joykumbhakar.vercel.app/hire"><img src="https://img.shields.io/badge/Hire_Me-Open_to_Work-1D1D1F?style=for-the-badge&logo=apple&logoColor=white" alt="Hire me"></a>
+  <a href="https://www.linkedin.com/in/joy-kumbhakar-889b66324/"><img src="https://img.shields.io/badge/LinkedIn-Connect-424245?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=Joykumbhakar&style=flat-square&color=0071E3&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
 
----
+<br>
 
-## 👨‍💻 About Me
+<div align="center">
 
-I'm an indie web developer, Android engineer, and systems builder with **4+ years** of freelance experience shipping production applications. My work spans AI-powered cloud software, secure mobile vaults, and embedded hardware interfaces.
-
-- ⚡ **Performance first** — lean architectures, optimized rendering, and zero gratuitous bundle bloat
-- 🔌 **From silicon to web** — ESP32/Arduino firmware, native Android, and cloud APIs working together
-- 🔐 **Security rigor** — AES-256 encryption, threat modeling, and hardened attack surfaces
-- 🏆 **3× hackathon winner** — award-winning AI, IoT, and software solutions
-
-| 📍 Location | 💼 Experience | 🚀 Production Apps | 🗣️ Languages |
+| 📍 Based in | 🧑‍💻 Focus | 🏆 Hackathons | 🌐 Languages |
 | :---: | :---: | :---: | :---: |
-| Asansol, India | 4+ years | 6+ | English, Hindi |
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-
-**Web & Mobile**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
-**Backend & Cloud**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-
-**Hardware & Embedded IoT**
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![NodeMCU](https://img.shields.io/badge/NodeMCU-0F172A?style=flat-square&logo=espressif&logoColor=white)
-
-**Core Domains:** DSA & Optimization · Machine Learning · Cybersecurity Engineering · AES-256 Cryptography · Electrical Systems
-
----
-
-## 🚀 Selected Projects
-
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| 🤖 **Jasica AI** | AI desktop companion combining local LLM reasoning with real-time IoT hardware telemetry. *(In development)* | [Live](https://jasicaai.vercel.app) · [Details](https://joykumbhakar.vercel.app/work/jasica-ai) |
-| 🛡️ **ElderGuard** | On-device spatial acoustic scanning that detects cloned AI voice scams to protect seniors in real time. | [Details](https://joykumbhakar.vercel.app/work/elderguard) |
-| 🔐 **SecureThings** | Zero-knowledge native Android data vault with AES-256 encryption, hardware-backed keys, and biometric access. | [Live](https://securethings.netlify.app) · [Details](https://joykumbhakar.vercel.app/work/securethings) |
-| 🎨 **Oscellion** | Social platform and interactive design canvas for creators to prototype, showcase, and collaborate on apps. | [Live](https://oscellion.vercel.app) · [Details](https://joykumbhakar.vercel.app/work/oscellion) |
-| 🖥️ **macOS Web** | Pixel-accurate, browser-based macOS Monterey recreation with multi-window management and dock physics. | [Live](https://osmac.vercel.app) · [Details](https://joykumbhakar.vercel.app/work/macos-web) |
-| 🖼️ **Converter Studio** | 100% on-device studio for converting files to images, unlocking PDFs, and creating passport photos and print sheets. | [Details](https://joykumbhakar.vercel.app/work/converter-studio) |
-
-➡️ **[See all projects →](https://joykumbhakar.vercel.app/work)**
-
----
-
-## 🎓 Education & Learning
-
-- 🔌 **Diploma in Electrical Engineering** — 2026–2029 *(pursuing)*
-- 🧠 **Artificial Intelligence & Machine Learning** — Coursera Specialization, 2025–2026
-- 🔒 **CyberSecurity Engineer** — 2024 · penetration testing, encryption standards, vulnerability assessment
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" alt="Joy's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Joykumbhakar&show_icons=true&theme=default&hide_border=true&title_color=2563EB&icon_color=2563EB" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joykumbhakar&layout=compact&theme=default&hide_border=true&title_color=2563EB" />
-
-<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Joykumbhakar&bg_color=FFFFFF&color=2563EB&line=2563EB&point=0EA5E9&area=true&area_color=38BDF8&hide_border=true&radius=8" />
+| Asansol, India | Web · Android · AI · IoT | 3× Winner | English · Hindi |
 
 </div>
 
 ---
 
-## 🌱 Beyond the Code
+## About Me
 
-When I'm away from the terminal, you'll find me solving mathematical logic puzzles, watching sci-fi cinema (Interstellar and the MCU), experimenting with recipes, or brewing espresso.
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3500&pause=1400&color=0071E3&center=true&vCenter=true&width=700&height=50&lines=Developer.;Builder.;Problem+Solver.;Bug+Hunter.;Engineering+Student." alt="Animated roles">
+</div>
+
+I'm **Joy Kumbhakar**, a developer and engineering student working at the intersection of **web, Android, AI, electronics, and IoT**. I enjoy taking an idea from concept to a shipped product, and understanding how every layer of the system works along the way.
+
+```mermaid
+flowchart LR
+    A([Idea]) --> B[Architecture] --> C[Development] --> D[Integration] --> E[Testing] --> F([Deployment])
+    classDef step fill:#0071E3,stroke:#0071E3,color:#ffffff;
+    class A,B,C,D,E,F step;
+```
+
+> **I don't just want to write code. I want to understand the systems behind it.**
 
 ---
 
-## 🤝 Let's Work Together
+## What I Build
 
-I'm open to freelance projects in web, Android, and AI/IoT development. Tell me about your idea at **[joykumbhakar.vercel.app/hire](https://joykumbhakar.vercel.app/hire)** or reach out directly:
+<div align="center">
+<table>
+<tr>
+<td width="25%" align="center">
+<h3>🌐 Web</h3>
+Modern websites, interfaces and full-stack applications.
+</td>
+<td width="25%" align="center">
+<h3>📱 Android</h3>
+Native apps with <b>Kotlin, Java and Jetpack Compose</b>.
+</td>
+<td width="25%" align="center">
+<h3>🧠 AI</h3>
+LLM-powered assistants, automation and intelligent systems.
+</td>
+<td width="25%" align="center">
+<h3>🔌 IoT</h3>
+<b>ESP32 · Arduino · Sensors · Automation</b>
+</td>
+</tr>
+</table>
+</div>
+
+---
+
+## Experience and Education
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center">
+<h3>6+ Years</h3>
+<b>Web Development</b><br>
+Websites, interfaces, experiments and web applications.
+</td>
+<td width="50%" align="center">
+<h3>3+ Years</h3>
+<b>Native Android</b><br>
+Android applications and mobile systems.
+</td>
+</tr>
+</table>
+</div>
+
+| Year | Milestone |
+| :--- | :--- |
+| 2026 – 2029 | 🎓 **Diploma in Electrical Engineering** *(pursuing)* |
+| 2025 – 2026 | 🧠 **AI and Machine Learning**, Coursera specialization |
+| 2024 | 🔒 **CyberSecurity Engineer**: pentesting, encryption, vulnerability assessment |
+| 2020 – Present | 💼 **Indie Web and Android Developer**: freelance and independent products |
+| — | 🏆 **3× Hackathon Winner**: AI, IoT and software solutions |
+
+---
+
+## Technology Stack
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joykumbhakar.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joy-kumbhakar-889b66324)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ProgramPros)
-[![Instagram](https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thejoykumbhakar)
-[![Email](https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thejoykumbhakar@gmail.com)
+| | |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,c,cpp,cs" alt="Languages"> |
+| **Web** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,tailwind" alt="Web"> |
+| **Android** | <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,firebase" alt="Android"> |
+| **Backend and Cloud** | <img src="https://skillicons.dev/icons?i=firebase,supabase,vercel,netlify" alt="Backend and cloud"> |
+| **IoT and Electronics** | <img src="https://skillicons.dev/icons?i=c,arduino" alt="IoT and electronics"> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Tools"> |
 
-<img width="100%" alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:1D4ED8,100:38BDF8&section=footer&reversed=true" />
+<sub>**AI:** `LLMs` · `AI Assistants` · `Tool Calling` · `Automation` &nbsp;|&nbsp; **IoT:** `ESP32` · `Sensors` · `Microcontrollers` · `Embedded C` · `Home Automation`</sub>
+
+</div>
+
+---
+
+## Featured Project
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=3000&pause=1200&color=0071E3&center=true&vCenter=true&width=600&height=55&lines=JASICA+AI" alt="Jasica AI">
+
+### LLM-Powered Personal AI Assistant
+
+<a href="https://jasicaai.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-jasicaai.vercel.app-0071E3?style=flat-square&logo=safari&logoColor=white" alt="Live demo"></a>
+<img src="https://img.shields.io/badge/Status-In_Development-424245?style=flat-square" alt="In development">
+
+</div>
+
+**Jasica AI** is a personal assistant designed to go beyond ordinary chatbot conversations. It understands natural-language requests, reasons about them, and acts on connected smart devices.
+
+```mermaid
+flowchart TB
+    U([User]) -- Natural language --> J
+
+    subgraph J[Jasica AI · LLM]
+        direction LR
+        J1[Understand] --> J2[Reason] --> J3[Decide]
+    end
+
+    J -- Tool call --> A[Action layer]
+    A --> L[Lights]
+    A --> C[AC]
+    A --> D[Smart devices]
+    L --> H([Smart home])
+    C --> H
+    D --> H
+
+    classDef step fill:#0071E3,stroke:#0071E3,color:#ffffff;
+    classDef endpoint fill:#424245,stroke:#424245,color:#ffffff;
+    class A,L,C,D step;
+    class U,H endpoint;
+```
+
+| Area | Focus |
+| :--- | :--- |
+| **LLM** | Natural-language understanding |
+| **AI** | Reasoning and intelligent responses |
+| **Automation** | Turning intent into actions |
+| **IoT** | Connected devices and real-time hardware telemetry |
+| **Tool Calling** | Giving AI the ability to perform actions |
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=1800&pause=600&color=0071E3&center=true&vCenter=true&width=700&height=45&lines=ASK+%E2%86%92+UNDERSTAND+%E2%86%92+REASON+%E2%86%92+DECIDE+%E2%86%92+ACT" alt="Jasica AI pipeline">
+</div>
+
+> **The goal is not simply to build an AI that talks. It's to build an AI that can interact with the world.**
+
+---
+
+## Selected Projects
+
+| Project | What it is | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🔐 **SecureThings** | Private Android vault for protected files and secrets, with AES-256 encryption and biometric access | `Android` `Java` `Kotlin` `Encryption` | [Live](https://securethings.netlify.app) · [Details](https://joykumbhakar.vercel.app/work/securethings) |
+| 🛡️ **ElderGuard** | On-device detection of cloned AI voice scams, built to protect seniors in real time | `Python` `On-device AI` | [Details](https://joykumbhakar.vercel.app/work/elderguard) |
+| 🎨 **Oscellion** | Social platform and interactive design canvas for creators | `Next.js` `Full-Stack` | [Live](https://oscellion.vercel.app) · [Details](https://joykumbhakar.vercel.app/work/oscellion) |
+| 🖥️ **macOS Web** | Pixel-accurate macOS Monterey recreation with multi-window workflows | `React` `UI/UX` | [Live](https://osmac.vercel.app) · [Details](https://joykumbhakar.vercel.app/work/macos-web) |
+| 🖼️ **Converter Studio** | 100% on-device file-to-image converter and passport photo studio | `HTML` `JavaScript` | [Details](https://joykumbhakar.vercel.app/work/converter-studio) |
+| 🛒 **SecureThing Store** | Marketplace for second-hand electronics and components | `Web` `E-Commerce` `JavaScript` | — |
+| 🏠 **IoT and Home Automation** | Software and electronics combined into practical automation systems | `C` `Arduino` `Sensors` | — |
+
+<div align="center">
+
+**[See the full portfolio →](https://joykumbhakar.vercel.app/work)**
+
+</div>
+
+---
+
+## Currently Exploring
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=2500&pause=800&color=0071E3&center=true&vCenter=true&width=700&height=45&lines=Artificial+Intelligence;LLM+Applications;AI+Assistants;IoT+and+Automation;System+Design;Product+Engineering" alt="Currently exploring">
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 Artificial Intelligence**<br>
+`LLMs` · `AI Assistants` · `Automation` · `Tool Calling`
+
+</td>
+<td width="50%" valign="top">
+
+**🔌 IoT and Embedded Systems**<br>
+`ESP32` · `Arduino` · `Sensors` · `Microcontrollers`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🏗️ System Design**<br>
+How APIs, services and components work together as complete systems.
+
+</td>
+<td width="50%" valign="top">
+
+**🚀 Product Engineering**<br>
+Turning ideas into usable products instead of isolated code experiments.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Bug Hunter Philosophy
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=19&duration=2200&pause=700&color=0071E3&center=true&vCenter=true&width=800&height=50&lines=FIND+THE+BUG;UNDERSTAND+THE+SYSTEM;DEBUG+THE+PROBLEM;FIX+THE+ROOT+CAUSE;IMPROVE+THE+SYSTEM;SHIP+BETTER+SOFTWARE" alt="Bug hunter philosophy">
+</div>
+
+```mermaid
+flowchart LR
+    A[Find] --> B[Understand] --> C[Debug] --> D[Fix] --> E[Improve] --> F([Ship])
+    F -.next bug.-> A
+    classDef step fill:#0071E3,stroke:#0071E3,color:#ffffff;
+    class A,B,C,D,E,F step;
+```
+
+> **Every bug is a lesson disguised as a problem.**
+
+I don't just want code that works. I want to understand **why it works, why it breaks, and how to build it better.**
+
+---
+
+## Engineering Direction
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=3000&pause=1000&color=0071E3&center=true&vCenter=true&width=750&height=50&lines=SOFTWARE+%C3%97+MOBILE+%C3%97+AI+%C3%97+ELECTRONICS;BUILDING+SYSTEMS%2C+NOT+JUST+CODE" alt="Engineering direction">
+</div>
+
+My long-term goal is to become a stronger **full-stack, systems-oriented engineer** who can work across the complete product lifecycle.
+
+```mermaid
+flowchart LR
+    I[Interface] --> B[Backend] --> M[Mobile] --> AI[AI] --> IoT[IoT] --> H[Hardware] --> AU[Automation]
+    classDef step fill:#0071E3,stroke:#0071E3,color:#ffffff;
+    class I,B,M,AI,IoT,H,AU step;
+```
+
+<div align="center">
+
+### The interesting part is where these technologies meet.
+
+</div>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Joykumbhakar&hide_border=true&background=1C1C1E&ring=0A84FF&fire=0A84FF&currStreakLabel=0A84FF&currStreakNum=F5F5F7&sideNums=F5F5F7&sideLabels=98989D&dates=98989D">
+  <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Joykumbhakar&hide_border=true&background=F5F5F7&ring=0071E3&fire=0071E3&currStreakLabel=0071E3&currStreakNum=1D1D1F&sideNums=1D1D1F&sideLabels=86868B&dates=86868B">
+</picture>
+
+<br><br>
+
+<img width="95%" alt="Contribution calendar" src="https://ghchart.rshah.org/0071E3/Joykumbhakar">
+
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=2500&pause=1000&color=0071E3&center=true&vCenter=true&width=700&height=45&lines=Open+Source+%C2%B7+AI+%C2%B7+Android+%C2%B7+IoT+%C2%B7+Automation+%C2%B7+Product+Engineering" alt="Interests">
+
+<p>Have a project in mind? <b><a href="https://joykumbhakar.vercel.app/hire">Tell me about it →</a></b> or write to <a href="mailto:thejoykumbhakar@gmail.com">thejoykumbhakar@gmail.com</a></p>
+
+<a href="https://joykumbhakar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0071E3?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/joy-kumbhakar-889b66324/"><img src="https://img.shields.io/badge/LinkedIn-Connect-424245?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/Joykumbhakar"><img src="https://img.shields.io/badge/GitHub-Follow-424245?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://instagram.com/thejoykumbhakar"><img src="https://img.shields.io/badge/Instagram-Follow-424245?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://x.com/ProgramPros"><img src="https://img.shields.io/badge/X-Follow-424245?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="mailto:thejoykumbhakar@gmail.com"><img src="https://img.shields.io/badge/Email-Write_me-0071E3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=17&duration=2000&pause=900&color=0071E3&center=true&vCenter=true&width=650&height=45&lines=Hunt+bugs.;Build+things.;Connect+software+with+the+real+world.;Keep+learning." alt="Closing message">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&section=footer&height=60&color=1C1C1E">
+  <img src="https://capsule-render.vercel.app/api?type=rect&section=footer&height=60&color=F5F5F7" width="100%" alt="">
+</picture>
 
 </div>
